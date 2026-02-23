@@ -303,7 +303,7 @@ aboutTabs.forEach((tab) => {
         {
           id: 3,
           name: "JavaScript",
-          icon: "javascript.png",
+          icon: "Javascript.png",
         },
         {
           id: 4,
@@ -629,3 +629,4 @@ document
         }
       );
   });
+
